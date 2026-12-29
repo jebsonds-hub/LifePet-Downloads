@@ -2,7 +2,7 @@
 
 Este repositório guarda só os instaladores do LifePet e os dados de cada versão. O código do jogo não fica aqui.
 
-Ainda não há nenhuma versão publicada. Quando houver, ela aparece em [Releases](https://github.com/jebsonds-hub/LifePet-Downloads/releases).
+As versões publicadas ficam em [Releases](https://github.com/jebsonds-hub/LifePet-Downloads/releases).
 
 ## Como instalar
 
